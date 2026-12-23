@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nova AI</string>
+    <string name="accessibility_desc">Nova AI Agent: আপনার দেওয়া লক্ষ্য অনুযায়ী স্ক্রিন পড়ে ও ট্যাপ/টাইপ করে। প্রতিটি কাজের আগে আপনার অনুমতি চাওয়া হয়।</string>
+</resources>

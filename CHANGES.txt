@@ -1,0 +1,413 @@
+v1.5.26 (2026-12-22)
+- Sk-এর agentic-removed ZIP থেকে বিল্ড, version bump
+
+v1.5.13
+- Settings-এর প্রথম পেজেই ভাগ ভাগ করে পুরো তালিকা
+
+v1.5.12
+- Voice gate: মিলের সীমা ৩৫% থেকে ৪৫%, লম্বা কথায় বারবার যাচাই, enroll-এর পর gate নিজে ON
+
+v1.5.11
+- Touch Guard পুরো বাদ
+
+v1.5.10
+- Side panel নতুন করে লেখা: app খুললে বন্ধ থাকবে
+
+v1.5.9
+- App lock: আটকে থাকা flag ও "প্রতিবার" অপশন ঠিক, lock screen আলাদা task-এ
+- Accessibility বন্ধ থাকলে সতর্কতা ও settings বোতাম
+
+v1.5.8
+- Settings থেকে grid দাগ ও বিন্দু বাদ; শুধু হোমের রঙের combination
+
+v1.5.7
+- Settings-এর ব্যাকগ্রাউন্ড, grid দাগ আর card রঙ হোম স্ক্রিনের সঙ্গে মেলানো
+
+v1.5.6
+- Voiceprint তৈরি না হওয়া ঠিক: onnxruntime 1.20.0 থেকে 1.24.3
+- Enroll-এর প্রথম বাক্য হিন্দির বদলে বাংলা
+
+v1.5.5
+- Face setup: ৫ ভাগের ring, দিকের তীর, scan line, ধাপের chip, শেষ screen
+- Model delete বোতাম বাদ
+
+v1.5.4
+- App খুললে side panel খোলা থাকার সমস্যা ঠিক
+
+v1.5.3
+- যেকোনো জিনিস মোছার আগে কনফার্মেশন (বোতাম ও voice)
+- Side panel থেকে page খুলে back করলে panel খোলা থাকে
+- Settings-এর পুরোনো page গুলো card design-এ; Backup page ৩টা card
+
+v1.5.1 (2026-12-22)
+- অ্যাপ খুললে warning card আসবে না (wake/accessibility banner বাদ), transcript box 166dp
+
+v1.5.0 (2026-12-22)
+- Transcript box তিরের মাথার দাগ পর্যন্ত: 154dp থেকে 166dp
+
+v1.4.9 (2026-12-22)
+- Home transcript text box মোটা: 154dp থেকে 240dp, নিচের দাগ পর্যন্ত
+
+v1.4.8 (2026-12-22)
+- অপ্রয়োজনীয় ফাইল বাদ: ডুপ্লিকেট avatar ছবি, পুরোনো voice_*.mp3 ২০টা, MorningPhotos.kt, leftover আইকন টেক্সট; README আপডেট (শুধু source)
+
+v1.4.7 (2026-12-22)
+- Settings hub card জমে যাওয়া ঠিক: ভিতরের AnimatedContent সরানো (scroll-এর সঙ্গে মিলছিল না), app navigation transition থাকলো (শুধু source)
+
+v1.4.6 (2026-12-22)
+- সকল page change-এ transition: সামনে গেলে ডান থেকে slide+fade, back-এ উল্টো; app navigation আর Settings ভিতরের page দুটোতেই (শুধু source)
+
+v1.4.5 (2026-12-22)
+- Category page-এ আলাদা card নয়: এক card-এর ভিতরে সব list, মাঝে দাগ (divider) (শুধু source)
+
+v1.4.4 (2026-12-22)
+- Settings search bar চিকন (44dp), Nova থিমের card রঙ/বর্ডার, ভিতরে 🔍 আইকন (শুধু source)
+
+v1.4.3 (2026-12-22)
+- Settings gap balance: search থেকে card, card থেকে card, section title — সব জায়গায় একই 10dp gap (শুধু source)
+
+v1.4.2 (2026-12-22)
+- LOOK & FEEL section পুরোপুরি বাদ, Appearance ডুপ্লিকেট (Soul Persona আছে) (শুধু source)
+
+v1.4.1 (2026-12-22)
+- Messages/Email/Typing/Morning Hello & Photos list বাদ (Sk-এর নির্দেশে, লজিক জোড়া হবে না) (শুধু source)
+
+v1.4.0 (2026-12-22)
+- সব Settings card-এ আইকন: নতুন page-গুলো, বাকি card আর ৬টা section card-এও (শুধু source)
+
+v1.3.9 (2026-12-22)
+- নতুন page যোগ (Nova থিমে): Messages & WhatsApp, Email, Typing, Morning Hello & Photos + Morning hello/Photos scan লজিক; SYSTEM section-এ card (শুধু source)
+
+v1.3.8 (2026-12-22)
+- Settings scroll জায়গা মনে থাকে: ঢুকলে উপরে, অন্য page থেকে back করলে list-এর ওই জায়গাতেই; section থেকে sub-page, back-এ section-এ ফেরে (শুধু source)
+
+v1.3.7 (2026-12-22)
+- Settings প্রথমে শুধু ৬টা section card; section-এ ঢুকলে তার সব list card (শুধু source)
+
+v1.3.6 (2026-12-22)
+- Soul Persona card ফেরত (Sk-এর নির্দেশে থাকবে) (শুধু source)
+
+v1.3.5 (2026-12-22)
+- Settings hub থেকে ডাবল list card সরানো: Theme, Behaviour, Typing, Emergency SOS, Touch Guard, Find Phone, Screen Lock, Soul Persona (একই page-এ যেত) (শুধু source)
+
+v1.3.4 (2026-12-22) — Sk-এর দেওয়া v1.3.3 ZIP থেকে বিল্ড, শুধু version bump (code 234) যাতে v1.5.9-এর উপরে install হয়
+
+v1.3.3 — Face/Voice ফিক্স + Maya-ধাঁচের UI (Nova থিমে)
+- অটো face ক্যাপচার ঠিক: আগে ব্যাকগ্রাউন্ড থ্রেড থেকে PreviewView.bitmap ডাকা হতো (শুধু main thread-এ চলে),
+  তাই কখনো ক্যাপচার হতো না। এখন ImageAnalysis frame থেকে সরাসরি; enroll, live test আর app unlock তিনটাতেই অটো।
+- Enroll: ৫ view-এ পোজ যাচাই (YuNet landmark), ৯ সেকেন্ডে না মিললে যা আছে তাই নেয়; শেষ হলে loop থামে
+  (আগে থামত না, duplicate person জমত); একই নামে আবার করলে বদলে যায়; embedding normalize করে গড়।
+- Unlock: "মাথা ঘোরাও" liveness (ডিফল্ট ON), আবার-জিজ্ঞেস-করার সময় (প্রতিবার/১মি/৫মি), fail ছবি ON/OFF।
+- Model download: progress %, MB, Cancel, ব্যর্থ হলে কারণ, .part + সাইজ যাচাই (YuNet + SFace + Speaker)।
+- Voice: মডেল ছাড়া enroll বন্ধ (আগে ১০-dim ছাপ সেভ হয়ে পরে মিলত না); ৬ phrase, প্রতিটা বোতাম চেপে ৫ সেকেন্ড,
+  energy-VAD দিয়ে শুধু কথা অংশ; role (boss/family/…); toggle ON করলে গলা না থাকলে recorder খোলে।
+- নতুন পেজ: Voice Guardian, Faces, Face Lock & Safety, Skills, Sub-agents (custom provider সহ), Connectors।
+- Settings পেজ ফিরে এলে তালিকা refresh হয়।
+
+v1.3.2 (2026-12-21)
+- Face auto capture: YuNet মডেল আগে ডাউনলোড নিশ্চিত, threshold 0.45 (শুধু source)
+
+v1.3.1 (2026-12-21)
+- "শুধু আমার গলা" লাইভ ভয়েসে কার্যকর; YuNet output/রং, face alignment ঠিক; মুখ আবার enroll করতে হবে (শুধু source, build হয়নি)
+
+v1.3.0 (2026-12-21)
+- Voice enroll Maya-র মতো: ৫ phrase, গড় voiceprint, consistency % (শুধু source)
+
+v1.2.9 (2026-12-21)
+- Face auto capture YuNet দিয়ে (আগে built-in detector ধরতো না), oval-এ সবুজ progress animation (শুধু source)
+
+v1.2.8 (2026-12-21)
+- Face মডেল দুটো Sk-এর GitHub থেকে ডাউনলোড (sface_w8 + yunet_640) (শুধু source)
+
+v1.2.7 (2026-12-21)
+- Speaker মডেল Maya-র ReDimNet2-B6 (Sk-এর GitHub, ~15MB auto-download), waveform input (শুধু source)
+
+v1.2.6 (2026-12-21)
+- Face লজিক Maya-র মতো: face_models ফোল্ডার, yunet640-sfacew8-v1 tag, পুরনো enroll stale (শুধু source)
+
+v1.2.5 (2026-12-21)
+- YuNet detector Maya-র মতো auto-download (~0.23MB), মুখের বাক্স ধরে crop, built-in fallback (শুধু source)
+
+v1.2.4 (2026-12-21)
+- Face মডেল SFace int8 ~10MB (Maya-র মতো), আগে 37MB ছিল (শুধু source)
+
+v1.2.3 (2026-12-21)
+- Code Chat পর্দা (project+প্রশ্ন/error, ঠিক code ফাইলে) + ভাসমান Coding pill overlay (শুধু source)
+
+v1.2.2 (2026-12-21)
+- Coding Maya সিস্টেমে: project তালিকা Kholo/Share ZIP/মুছো, code chat, coding pill, Termux অবস্থা (শুধু source)
+
+v1.2.1 (2026-12-21)
+- Voice Guardian page Maya সিস্টেমে: model, চেনা গলা তালিকা+হটাও, নাম দিয়ে add, test, শুধু-আমার-গলা, privacy (শুধু source)
+
+v1.2.0 (2026-12-21)
+- Faces: পরিবার/বন্ধু add (নাম+সম্পর্ক+রাজি), তালিকা, হটানো, Live test নাম বলে (শুধু source)
+
+v1.1.9 (2026-12-21)
+- Faces page Maya লজিক/ডিজাইনে: model pill, চেনা তালিকা, rescan, privacy, সব মুছো (শুধু source)
+
+v1.1.8 (2026-12-21)
+- Face: oval guide (মুখ মিললে সবুজ) + auto capture (স্থির মুখে নিজে ছবি) (শুধু source)
+
+v1.1.7 (2026-12-21)
+- Face setup Maya সিস্টেমে: ৫ view গড় enroll + Live test score (শুধু source)
+
+v1.1.6 (2026-12-21)
+- সম্পূর্ণ Settings আলাদা page: Skills/Triggers/Support/Agentic/Macros/Safety/Connectors/Coding/Marketing (শুধু source)
+
+v1.1.5 (2026-12-21)
+- Faces ও Voice Guardian আলাদা section page, Maya সিস্টেমে Nova ডিজাইনে (শুধু source)
+
+v1.1.4 (2026-12-21)
+- Settings hub Maya Advanced তালিকার ধাঁচে: LOOK & FEEL / SAFETY & ACCESS / SYSTEM list, UI Nova-র নিজের (শুধু source)
+
+v1.1.3 (2026-12-21)
+- সম্পূর্ণ audit (Maya মিলিয়ে): backup-এ voice print যেত, বন্ধ; Notion/Todoist token ঘর; মরা decision_log_old সরানো (শুধু source)
+
+v1.1.2 (2026-12-21)
+- Face মডেল Maya মতো: APK থেকে সরানো, নিজে ডাউনলোড হয় (SFace ~37MB); আগের enroll আবার করতে হবে (শুধু source)
+
+v1.1.1 (2026-12-21)
+- তালিকা ২৩ (Marketing/Leads/Markets) Maya কোড মিলিয়ে: weekly spend/CPL হিসাব (শুধু source)
+
+v1.1.0 (2026-12-21)
+- তালিকা ১৯ (Coding/Website/Termux) Maya কোড মিলিয়ে: project delete, Termux status/guidance (শুধু source)
+
+v1.0.9 (2026-12-21)
+- তালিকা ১৮ (Connectors) Maya কোড মিলিয়ে: Notion + Todoist যোগ (শুধু source)
+
+v1.0.8 (2026-12-21)
+- তালিকা ১৭ (Face/app lock/touch/find/SOS) Maya কোড মিলিয়ে যাচাই: সব অংশ আছে; face মডেল APK-তেই থাকল (ডাউনলোডের নির্ভরযোগ্য ঠিকানা পাওয়া যায়নি, অনুমান করে বদলাইনি) (শুধু source)
+
+v1.0.7 (2026-12-21)
+- তালিকা ১৬ (Sub-agent) Maya কোড মিলিয়ে: custom OpenAI-compatible provider fallback (শুধু source)
+
+v1.0.6 (2026-12-21)
+- তালিকা ১৫ (Agentic) Maya কোড মিলিয়ে: brain model বাছাই, thinking toggle, status-এ brain/voice (শুধু source)
+
+v1.0.5 (2026-12-21)
+- তালিকা ১৪ (WhatsApp/support) Maya কোড মিলিয়ে: auto-reply সুরক্ষা, allow/block chat তালিকা (শুধু source)
+
+v1.0.4 (2026-12-21)
+- তালিকা ১৩ (Scheduled/triggers) Maya কোড মিলিয়ে: trigger battery_full/power_save/headset/bluetooth/silent/app_install (শুধু source)
+
+v1.0.3 (2026-12-21)
+- তালিকা ১২ (Macros/Skills) Maya কোড মিলিয়ে: skill store, install all, আরও ৪টা skill (শুধু source, build হয়নি)
+
+v1.0.2 (2026-12-21)
+- তালিকা ১১ (Barge-in/echo) Maya কোড মিলিয়ে: off/on/shadow mode, decision log
+
+v1.0.1 (2026-12-21)
+- তালিকা ১০ (Awareness/decision log) Maya কোড মিলিয়ে: alert/balanced/ambient mode, follow-up window, CSV dump
+
+v1.0.0 (2026-12-21)
+- তালিকা ৯ (Voice Guardian) Maya মতো: speaker মডেল APK-তে নয়, ডাউনলোড হয় (~26MB ERes2Net); মডেল থাকলে আসল embedding, না থাকলে সাধারণ ছাপ
+
+v0.9.9 (2026-12-21)
+- তালিকা ৮ (Backup) Maya কোড মিলিয়ে: counts, Group B/C ডেটা, key/token/voice-face print বাদ
+
+v0.9.8 (2026-12-21)
+- তালিকা ৭ (Mood) Maya কোড মিলিয়ে: mood এখন কথার সুরে কাজ করে (quick row Sk-এর কথায় বাদই থাকল)
+
+v0.9.7 (2026-12-21)
+- তালিকা ৬ (Settings search/voice) Maya কোড মিলিয়ে: মুখে আরও ১৩টা সেটিং, বাংলায় search
+
+v0.9.6 (2026-12-21)
+- তালিকা ৫ (Call announce/driving) Maya কোড মিলিয়ে: caller-এর নাম, {name} reply, driving notification + ১ ঘণ্টায় নিজে বন্ধ
+
+v0.9.5 (2026-12-21)
+- তালিকা ৪ (wait/undo) Maya কোড মিলিয়ে: ধাপের ইতিহাস, undo-তে লেখা/scroll সত্যিই ফেরানো
+
+v0.9.4 (2026-12-21)
+- তালিকা ৩ (Tool result) Maya কোড মিলিয়ে: পুরো status-সেট (blocked_by_os, nothing_to_do সহ) + মডেলের জন্য status নিয়ম
+
+v0.9.3 (2026-12-21)
+- তালিকা ২ (Accessibility health) Maya কোড মিলিয়ে: service মরে/বন্ধ হলে কারণসহ
+  Home banner + এক-ট্যাপ fix; WRITE_SECURE_SETTINGS (ADB/root grant পেলে) দিয়ে
+  নিজে accessibility আবার চালু, payment app-এর জন্য সাময়িক বন্ধ; Health পেজে
+  ADB command copy, root grant চেষ্টা, restricted settings/autostart পথ
+
+v0.9.2 (2026-12-21)
+- তালিকা ১ (Wake health) Maya কোড মিলিয়ে: ব্যর্থ হলে Home-এ কারণসহ banner + এক-ট্যাপ fix
+
+v0.9.1 (2026-12-21)
+- Face enroll ঠিক: model input rewind + EXIF rotation + error দেখানো
+
+v0.9.0 (2026-12-21)
+- Group C 17: Face/App lock (FaceNet মডেল APK-র ভিতরে, enroll, PIN fallback,
+  intruder ছবি, attempt log), Touch Guard, Find phone (SMS keyword), SOS
+- Group C 18: Connectors — GitHub, Telegram, Google Drive, Gmail (+Vercel token)
+- Group C 19: Coding project, website তৈরি/preview/Vercel publish, Termux command
+- Group C 23: Marketing profile/calendar, Leads, Markets quote/watchlist
+- 20 (PC link) পরে হবে — Sk-এর কথা অনুযায়ী
+
+NovaAI পরিবর্তনের তালিকা
+========================
+
+v0.8.3 (2026-12-21)
+- শুধু Live mode চালু থাকলেই HUD floating (কার্ড/বাটন); Live বন্ধ থাকলে কখনো নয়
+- Avatar ব্যাকগ্রাউন্ড সার্কেল একটু ছোট, ডট-ডট রিং ব্যাকগ্রাউন্ডের বাইরে
+- ফেসবুক/দারাজ/ইনস্টাগ্রাম খুলতে বললে ব্রাউজার নয়, আসল অ্যাপ খুলবে;
+  স্ক্রলও ওই অ্যাপেই। সাইটের নাম একা থাকলেই ওয়েব সার্চ ধরা হবে না,
+  দাম/সার্চের উদ্দেশ্য থাকলেই ব্রাউজার।
+
+v0.8.2 (2026-12-21)
+- Avatar সার্কেলের ভিতরে নিজের গাঢ় ব্যাকগ্রাউন্ড; পেজের grid দাগ ভিতরে দেখা যাবে না
+
+v0.8.1 (2026-12-21, Group B)
+- 9 Voice Guardian: কণ্ঠ enroll/verify (band-energy ছাপ), voice gate toggle
+- 10 Awareness decision log: auto-reply/trigger/macro/agentic সিদ্ধান্তের লগ
+- 11 Barge-in echo guard: প্রতিধ্বনি baseline শিখে তার ২.৪ গুণে আসল বাধা ধরে
+- 12 Macros (নাম দিয়ে টুল-ধাপ সেভ/চালানো) + Skills (study/business/coding/
+  health/finance/english prompt pack)
+- 13 Scheduled task (N মিনিট পরে বলা) + event triggers (battery/charger/Wi-Fi)
+- 14 WhatsApp report (গ্রুপ চিহ্নসহ) + support mode (ব্যবসার তথ্য)
+- 15 Agentic engine: ফোনের STT + Gemini text + টুল + TTS (Live quota-র বিকল্প)
+- 16 Sub-agent: researcher/writer/coder/planner/critic, মডেল chain fallback
+- Settings -> Group B Features পেজ; মুখে টুল: macro, nova_skill, decision_log,
+  voice_guardian, event_trigger, schedule_task, whatsapp_report, support_mode,
+  agentic_mode, delegate_task
+
+v0.8.0 (2026-12-21, Sk-এর নির্দেশে)
+- ভার্সন 0.7.8 থেকে 0.8.0 করা হলো (কাজ v0.7.8-এরই)
+
+v0.7.8 (2026-12-21, Sk-এর নির্দেশে)
+- হোম থেকে quick action row (mood কার্ডসহ) বাদ দেওয়া হলো
+- mood এখনো nova_settings টুলে মুখে বদলানো যায় (mood happy/loving/sulky/angry)
+- টাস্কের সময় ঠিকভাবে বাংলায়: (17:00) নয়, (বিকেল ৫টা); পুরোনো টাস্কেও দেখানোর সময় ঠিক হয়ে যাবে
+- HUD নিয়ম সংশোধন (Sk-এর স্ক্রিনশট অনুযায়ী): Nova খোলা থাকলে কার্ড/বাটন
+  কোনোটাই নয়; অন্য অ্যাপ চালু থাকলে শুধু ছোট বাটন; বড় কার্ড শুধু
+  মোবাইলের হোম স্ক্রিনে; ছোট বাটনে ক্লিক করলে বড় কার্ড বের হবে,
+  minimize করলে আবার ছোট বাটন হয়ে থাকবে; অ্যাপ বদলালে আবার ছোট বাটন
+
+v0.7.7 (2026-12-21, Maya Group A — clean-room, Maya-র কোড/অ্যাসেট কপি নয়)
+1. Wake health check: wake/clap, service জীবিত কিনা, mic/notification
+   permission, battery ছাড়, autostart — কারণ + এক-ট্যাপ fix (Settings → Health Check)
+2. Accessibility health: চালু বনাম জীবিত আলাদা করে, notification access,
+   overlay, payment app (bKash/Nagad/Rocket/Google Pay/Paytm/PhonePe) সতর্কতা
+3. Tool result কাঠামো: প্রতিটি টুলের ফল [status=ok|needs_input|
+   needs_permission|not_found|failed|blocked_by_policy] সহ মডেলের কাছে যায়
+4. wait_for_screen_text (লেখা আসা/যাওয়া পর্যন্ত অপেক্ষা) ও
+   undo_last_step (Back দিয়ে এক ধাপ পেছনে; পাঠানো মেসেজ ফেরে না)
+5. Call announcement toggle + Driving mode (সর্বোচ্চ ১ ঘণ্টা: কল reject,
+   SMS auto-reply, কে কল করেছিল ঘোষণা)
+6. Settings search + nova_settings টুলে মুখে বলে setting বদলানো
+   (wake/clap/sfx/speak/auto-start/call announce/driving/language/mood)
+7. হোমে mood কার্ড (happy/loving/sulky/angry, ট্যাপে বদলায়) + quick actions
+8. Backup & Restore: memories/notes/tasks/ledger/aliases/routines/settings
+   এক JSON ফাইলে; API key কখনো ওঠে না; restore merge করে, মোছে না
+- health_check টুলও যোগ (মুখে জিজ্ঞেস করলেই কারণসহ রিপোর্ট)
+- শুধু ফাইল রেডি (Sk-এর নির্দেশে এখন build নয়); দুইবার static চেক করা
+
+v0.7.6 (2026-12-21, ছোট সমস্যা সংশোধন — Sk-এর v0.7.5 ফোল্ডার থেকে)
+- ভাষা বাছাইয়ে duplicate "auto" শাখা সরানো (দ্বিতীয়টা কখনো চলত না)
+- settings.gradle.kts-এ local maven-এর ভুল পথ ঠিক করা
+  (workspace/tools/local-maven-repo -> android-tools/local-repo);
+  পথ না থাকলে আগের মতোই google/mavenCentral
+- Release signing: keystore.properties + Sumon.jks থাকলে সেটা দিয়ে,
+  না থাকলে debug keystore। Password source-এ নেই, ZIP-এও যাবে না।
+  (আগে release সবসময় debug keystore দিয়ে হতো — Sumon-signed
+  release-এর উপরে install হতো না)
+- নোট: সরবরাহ করা ফোল্ডারে v0.7.4 ও v0.7.5-এর CHANGES entry ছিল না;
+  অনুমান করে লেখা হয়নি
+- শুধু ডিবাগ বিল্ড (রিলিজ Sk বললে তখন)
+
+v0.7.3 (2026-12-21, Archer রিপোর্টের সাথে মিলিয়ে)
+- notification reply শুধু হুবহু sender মিললে যায়; নাম ছাড়া পাঠায় না
+
+v0.7.2 (2026-12-21)
+- ব্যর্থ উত্তরের পর আবার পাঠালে PDF আর বাদ পড়ে না
+- দ্রুত দুইবার SEND চাপলে দুটো অনুরোধ যায় না
+
+v0.7.1 (2026-12-21)
+- wake/clap সেটিং বদলালে service পুরোনো মান পড়ত না যাতে: আগে সেভ, তারপর restart
+
+v0.7.0 (2026-12-21, মেসেজ পাঠানোর নিরাপত্তা)
+- header-এ আংশিক নাম মিললে আর পাঠায় না
+- Send চাপার পর যাচাই না হলে "পাঠানো হয়েছে"/"পাঠাইনি" কোনোটাই দাবি করে না
+- ঘরের hint লেখাকে খসড়া ধরে না
+
+v0.6.9 (2026-12-21, দ্বিতীয় দফা যাচাই)
+- ফাঁকা নামে routine মোছা/চালানো ও headline সেভ হয় না
+- অ্যাপ চালু হলে সময় হয়ে যাওয়া routine আর বাতিল হয় না
+- camera/selfie/close_app-এর পর আবার Nova-তে ফেরে (v0.6.8-এ বাদ পড়েছিল)
+
+v0.6.8 (2026-12-21, লজিক বাগ ঠিক)
+- ফাঁকা নামে task/note/memory আর মোছে না
+- শপিং সার্চে শব্দের ভেতরের অক্ষর আর কাটা যায় না
+- শুধু মেসেজিং কাজের পর Nova-তে ফেরে
+- text chat-এও ১০টা tool চলে
+- screen agent শুধু গোপন ঘর/captcha-তে থামে
+- Live: 1011-কে quota ধরে না, reconnect-এ timeout, barge-in-এর পর অডিও বন্ধ
+
+v0.6.7 (2026-12-21, camera tool)
+- open_live_camera + take_selfie tool: "লাইভ ক্যামেরা ওপেন করো" /
+  "সেলফি তোলো" বললে Nova নিজে camera খোলে, selfie গ্যালারিতে সেভ করে
+  (Pictures/NovaAI)। আগে camera tool ছিলই না বলে "পারি না" বলত।
+
+v0.6.6 (2026-12-21, avatar শুরুতেই তৈরি)
+- persona শুরুর মান mirror থেকে (DataStore দেরিতে Orb→Female morph নয়)
+- অ্যাপ শুরুতেই avatar cloud পেছনে তৈরি শুরু, home আসার আগেই তৈরি
+
+v0.6.5 (2026-12-21, avatar দ্রুত আসা)
+- Theme system বাদ (Aria-র নির্দেশ): আগের মতো শুধু dark
+- বাছাই করা avatar-এর particle cloud আগে তৈরি হয়ে সঙ্গে সঙ্গে দেখায়;
+  বাকি দুটো পেছনে তৈরি হয়। আগে তিনটাই একসঙ্গে তৈরি হতো বলে Orb দেরি
+  করে আসত আর Female/Male-এ ছবি-preview দেখাত। Particle সংখ্যা একই।
+
+v0.6.4 (2026-12-21, অন্য অ্যাপে কাজের সময় HUD)
+- Live চলাকালে অন্য অ্যাপে গেলে (WhatsApp মেসেজ ইত্যাদি) PiP নয়,
+  NOVA HUD popup নিজে থেকে উঠবে; অ্যাপে ফিরলে লুকাবে
+  (Settings থেকে HUD চালু থাকলে থাকবে)
+- মেসেজের পর অ্যাপে ফেরা শক্ত করা: task সামনে আনা (moveToFront) + intent,
+  PiP/ব্যাকগ্রাউন্ডে আটকে থাকবে না
+
+v0.6.3 (2026-12-21, PiP/HUD সংশোধন — Archer মিলিয়ে)
+- PiP এখন শুধু camera/screen vision preview চালু থাকলে (Archer-এর মতো);
+  শুধু Live চললে background-এ পুরো home UI-এর PiP আসবে না, HUD popup দেখাবে
+
+v0.6.2 (2026-12-21, YouTube Ad/Sponsored লজিক সংশোধন)
+- videoId বাছাই Archer-এর মতো: আগে videoRenderer (আসল result), ad/promoted বাদ
+- search-এ videos-only filter (sp=EgIQAQ%3D%3D, Archer-এর মতো)
+- resolve ব্যর্থ হলে অন্ধ tap বন্ধ (প্রথমটা ad হতে পারে); screen agent-কেও
+  Ad/Sponsored ট্যাপ নিষেধ
+
+v0.6.1 (2026-12-21, Aria-র নির্দেশে version bump; code 141)
+- v0.5.9-এর সবকিছু একই, শুধু version 0.6.1
+
+v0.5.9 (2026-12-21, Archer 2.1.2 পুনঃযাচাইয়ে বাদ পড়া — শুধু Archer-এ প্রমাণিত জিনিস)
+- Chat markdown/code rendering, conversation history খোলা/খোঁজা/মোছা
+- PiP (Live চলাকালে), System Setup checklist dialog, চলমান tool card
+- Update banner + release notes + auto-update toggle
+- Memory edit + search; Ledger edit/delete/settle/due/30-day net; Invoice PDF share
+- Headlines count/custom query/language/ছবি/read অবস্থা
+- RESPONSE LENGTH, Hindi/Urdu, THEME DARK/LIGHT/CUSTOM, auto-start voice,
+  speak responses, speech rate/pitch slider
+- Log share, browser Minimize pill, backup rules (শুধু settings), manifest queries,
+  voice_messages FTS (DB v7)
+- বাদ: proactive chip (Archer-এ প্রমাণ পাওয়া যায়নি — অনুমান করে যোগ করা হয়নি)
+
+v0.5.8 (2026-12-21, Archer 2.1.2 তুলনায় যা যা কম ছিল একটা একটা করে যোগ)
+- Live: session resumption handle ফোনে সেভ থাকে (2 ঘণ্টা, model/persona মিললেই), context compression targetTokens, reconnect-এর সময় mic অডিও আটকানো, AEC/NS/AGC ঠিকমতো release, কম latency speaker buffer
+- Model chain: পরিচিত Live model আগে, অজানা নাম পরে; Settings-এ বেছে নেওয়া Live model আর জোর করে বদলানো হয় না
+- PDF: Gemini Files API আপলোড (50 MB পর্যন্ত), PDF chip + শুধু PDF পাঠানো যায়
+- Sync: API key ক্লাউড থেকে কখনো import হয় না (পুরোনো ব্যাকআপে থাকলেও নয়)
+- Wake: recognizer fallback-এ clap recorder বন্ধ (mic লড়াই শেষ), trigger-এ wake mic সঙ্গে সঙ্গে ছাড়ে
+- Grounding: উত্তরের শেষে সূত্রের তালিকা
+- Crash: report share বোতাম
+- Updater: JSON manifest থেকে ডাউনলোড, SHA-256 + package + certificate যাচাই করে install; Settings → About & Updates-এ URL ও Check বোতাম
+- Release: minify + shrinkResources চালু, local maven path শর্তসাপেক্ষ
+
+v0.5.2 (2026-12-21)
+- Archer v2.1.2 কোড মিলিয়ে চ্যাট মডেল চেইনের ক্রম ঠিক করা: gemini-3.5-flash-lite -> gemini-3.8-flash -> gemini-4-hydrogen (GeminiClient.kt CHAT_CHAIN)
+- বিল্ডের আগে দুইবার রিভিউ চেক করা হয়েছে
+- শুধু ডিবাগ বিল্ড (রিলিজ Sk বললে তখন)
+
+v0.5.6 (2026-12-21, Sk-এর sim-return-fix ফোল্ডার থেকে ডিবাগ বিল্ড; ভেতরে ছিল v0.5.2)
+- SIM কল: parseSim ("SIM 1"/"সিম ১"/"ওয়ান" সব বোঝে), PhoneAccountHandle মিলিয়ে সরাসরি কল, না মিললে chooser-এ ব্যাজ/নাম দেখে সঠিক সারি ট্যাপ
+- WhatsApp/Telegram/Messenger/IMO মেসেজের পর অ্যাপে ফেরা: returnToNova (overlay dot + দুইবার চেষ্টা + full-screen intent fallback), Live ও টেক্সট-চ্যাট দুই পথেই
+- Diag লগ: কোন পথে টুল চলল, chooser/return-এ কী হলো — log-এ diag লাইন
+- শুধু ডিবাগ বিল্ড
+
+v0.5.7 (2026-12-21, সোর্স-অনলি)
+- CHANGES.txt-তে v0.5.6-এর এন্ট্রি যোগ (আগে শুধু v0.5.2 পর্যন্ত ছিল); কোডে আর কোনো পরিবর্তন নেই

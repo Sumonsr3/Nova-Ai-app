@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1079511595282",
+    "firebase_url": "https://nova-ai-65e2c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nova-ai-65e2c",
+    "storage_bucket": "nova-ai-65e2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1079511595282:android:b7882828bf12f1a9c69bcb",
+        "android_client_info": {
+          "package_name": "com.novaai.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1079511595282-8cf0n2f700690b61mbhk1qvcpsahoi2c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.novaai.app",
+            "certificate_hash": "509486206c864452dba0070b61b71a35138a46d7"
+          }
+        },
+        {
+          "client_id": "1079511595282-u4he1hmu059l6add2lban6n8ovqr3qqs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJs_YuGBfS37UcUBKEHHPvuxhuQLByJaM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1079511595282-u4he1hmu059l6add2lban6n8ovqr3qqs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
